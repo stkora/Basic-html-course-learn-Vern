@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Example</title>
+    <!--font color by css-->
+    
+    <style type="text/css">
+        .heading-color {
+            color: rgb(49, 44, 182);
+            font-size: 20px;
+            
+        }
+        #heading-style {
+            color:rgb(165, 41, 19);
+            font-size: 18px;
+            
+        }
+         input:focus {
+        border: 1px solid lightblue; 
+        box-shadow: 10px 10px 10px black;
+        color:blue;
+        width:150px;
+        
+    }
+    body{
+        background-color: pink;
+        background-size:1100px 1100px;
+        background-repeat: no-repeat;
+        backface-visibility: visible;
+        
+    }
+    </style>
+    <!--body color by javascript-->
+    <script type="text/javascript">
+        function changeBackground() {
+            document.body.style.background="lightblue";
+
+        }
+        function KeyDown(){
+            document.body.style.background ="cyan";
+        }
+        function KeyPress(){
+            document.body.style.background ="lightyellow";
+        }
+        function KeyUp(){
+            document.body.style.background ="lightgreen";
+        }
+        function myFunction(){
+            alert("button is clicked");
+
+        }
+        function MyFunction(){
+            alert("Are you sure to submitted!");
+        }
+        function MouseOverFunction(){
+            document.body.sytyle.background="lightblue";
+        }
+        function MouseOutFunction(){
+            document.body.sytyle.background="lightred";
+        }
+
+    </script>
+    <meta charset="utf-8">
+    <meta name="Id" content="this is my first form">
+    <meta name="Description" content="this is the my official page for form">
+    <meta http-equiv="refresh" content="30">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0>"
+    <link rel="stylesheet" href="script.js">
+    
+</head>
+
+<body>
+
+    
+    <form id="form-control" action="submition.html" method="post" target="_self" onreset=""></form>
+     <ul>
+        <b><li class="heading-color">Fill the form</li></ul></b>
+     </ul>
+    <fieldset>
+       
+        <legend id="heading-style">Registration form</legend>
+        <!--user identity informtion-->
+        <lable>First Name : </lable><input type="text" name="First Name" placeholder="First Name"  autofocus onblur="changeBackground()"><br><br>
+        <lable>Last Name : </lable><input type="text" name="Last Name" required autocomplete="off"  onkeydown="KeyDown()"><br><br>
+        <lable>User Name: </lable><input type="text" name="User Name" required autocomplete="off" onfocus="" onkeypress="KeyPress()"><br><br>
+        <lable onmouseover=" MouseOverFunction()" onmouseout="MouseOutFunction()">Email: </lable><input type="email" name="email" required autocomplete="off" oninput="" onkeyup=""><br><br>
+        <lable>Password : </lable><input type="pasword" name="pasword"required autocomplete="off" onreset="KeyUp()"><br><br>
+        <lable>Gender : </lable>
+        <input type="radio" name="gender" value="male" required>Male
+        <input type="radio" name="gender" value="female" required>Female
+        <input type="radio" name="gender" value="other" required>Other
+        <br><br>
+        
+
+        <!--user hobby-->
+        <lable>Sports : </lable>
+        <br><input type="checkbox" name="hobby" value="Football"required>Football
+        <br><input type="checkbox" name="hobby" value="Cricket"required>Circket
+        <br><input type="checkbox" name="hobby" value="volleyball"required>volleyball
+        <br><br><lable>Address :</lable><textarea></textarea>
+        
+        <!--file selection-->
+        <br><br><input type="file" name="File"required>
+        <br><br><lable>Color :</lable> 
+        <input type="color" name="color">
+        
+        <br><br>
+        <!--date selection-->
+        <lable>Date :</lable>
+        <input type="date" name="Birthdate" autocomplete="off"required>
+        <!--date selection-->
+        <br><br><lable>Month :</lable>
+        <input type="month" name="month" autocomplete="off"required>
+        <br><br>
+        <!--phone number selection-->
+        <lable>Phone number:</lable>
+        <input type="number" name="telephonenumber" autocomplete="off"required>
+        <br><br>
+        <!-- valid contact number  selection-->
+        <lable>Contact Number :</lable>
+        <input type="tel" name="ContactNumber" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required>
+         <br><br>
+         <!--url selection-->
+        <lable>URL:</lable>
+        <input type="url" name="url" autocomplete="off">
+         <br><br>
+         <!--week selection-->
+        <lable>Week:</lable>
+        <input type="week" name="week" autocomplete="off">
+         <br><br>
+         <!--search selection-->
+        <lable>search:</lable>
+        <input type="search" name="search" autocomplete="off"><input type="submit" value="submit">
+        <br><br><input type="submit" value="submit"onclick="MyFunction()">
+        <input type="reset" value="Reset">
+        <button onclick="myFunction()">Click Me!</button>
+        <!--audio adding-->
+        <br><br>
+        <audio controls width="100" hight="100">
+            <source src="audio.mp3" type="audio/mp3">
+        </audio>
+        <!--video adding-->
+        <br><br>
+        <video controls width="320" height="240" poster="image/rajib.jpg" loop preload="none">
+            <source src="image/status.mp4" type="video/mp4">
+        </video>
+        
+
+    </fieldset>
+    </form>
+    
+</body>
+</html>

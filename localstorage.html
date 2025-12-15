@@ -1,0 +1,28 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+    
+    <title>Example Local Storage</title>
+    <script type="text/javascript">
+        function clickCounter(){
+            if(typeof(Storage) !=="undefined"){
+                if(sessionStorage.clickCount){
+                    sessionStorage.clickCount = Number(sessionStorage.clickCount) + 1;
+
+                }else{
+                    sessionStorage.clickCount = 1;
+                }
+                document.getElementById("result").innerHTML = "you have clicked the button" + sessionStorage.clickCount + "times";
+            }else{
+                document.getElementById("result").innerHTML = "your browser doesn't supported web storage";
+            
+            }        
+    }
+            
+    </script>
+ </head>
+ <body>
+    <button onclick="clickCounter()">Click Me!</button>
+    <P id="result"></P>
+ </body>
+ </html>

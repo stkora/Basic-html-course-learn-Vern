@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Page Title</title>
+    
+</head>
+<body>
+    <P id="result"></P>
+    <script type="text/javascript">
+        if(typeof(Storage) !="undefined"){
+            localStorage.setItem("name","rajib");
+            document.getElementById("result").innerHTML =localStorage.getItem("name");
+        }else{
+            document.getElementById("result").innerHTML ="sorry! your browser doesn;t support web storage";
+        }
+
+
+    </script>
+</body>
+</html>

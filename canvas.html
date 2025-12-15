@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>canvas Example</title>
+</head>
+<body>
+
+    <canvas  id="myCanvas" width="300" height="100" style="border:2px solid;">
+        Your browser doesn't support Canvas Tag
+
+    </canvas>
+    <script type="text/javascript">
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+        ctx.fillstyle = "#ff0000";
+        ctx.fillRect =(0,0,200,100);
+
+    </script>
+
+    
+</body>
+</html>
